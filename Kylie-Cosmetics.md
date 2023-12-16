@@ -2,3 +2,4 @@ While the Kardashian family is often credited with influencing mainstream cultur
 
 [HTML Document featuring analysis](https://rpubs.com/delffso/1126846)
 [Quarto Document featuring analysis](https://github.com/oliviadelffs/DS/blob/main/Kylie%20Cosmetics.qmd)
+[R Script featuring web-scraping process](https://github.com/oliviadelffs/DS/blob/main/Kylie%20Cosmetics%20Scraping.R)
